@@ -6,6 +6,10 @@ use Lib\Utils;
 
 class Article_tables extends Controller 
 {
+	protected $categories = null;
+	protected $tags = null;
+	protected $mode = null;
+
 	public function __construct() 
 	{
 		$this->categories = $this->load_model('categories_model');

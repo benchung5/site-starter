@@ -8,6 +8,7 @@ use Lib\Upload;
 class Articles extends Controller 
 {
 	protected $articles = null;
+	protected $files = null;
 
 	public function __construct() 
 	{

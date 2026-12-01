@@ -7,6 +7,8 @@ use Lib\Utils;
 
 class Articles extends Controller 
 {
+	protected $articles;
+
 	public function __construct() 
 	{
 		$this->articles = $this->load_model('articles_model');

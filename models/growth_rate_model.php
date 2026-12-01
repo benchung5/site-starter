@@ -6,6 +6,7 @@ use Lib\Utils;
 class Growth_rate_model extends Model
 {
 	public $options;
+	public $growth_rate;
 
 	public function __construct() {
 		parent::__construct();

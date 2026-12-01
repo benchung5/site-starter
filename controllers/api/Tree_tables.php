@@ -7,6 +7,31 @@ use Lib\Utils;
 class Tree_tables extends Controller 
 {
 	protected $origins = null;
+	protected $eco_benefits = null;
+	protected $native_to = null;
+	protected $zones = null;
+	protected $tree_categories = null;
+	protected $genuses = null;
+	protected $tags = null;
+	protected $shapes = null;
+	protected $light = null;
+	protected $soil = null;
+	protected $natural_habitat = null;
+	protected $common_uses = null;
+	protected $transplanting = null;
+	protected $unique_attractions = null;
+	protected $tolerances = null;
+	protected $reproduction_types = null;
+	protected $dormancy_treatments = null;
+	protected $tastes = null;
+	protected $organ_systems = null;
+	protected $thermal_nature = null;
+	protected $moisture = null;
+	protected $parts_used = null;
+	protected $preparations = null;
+	protected $organs_and_tissue = null;
+	protected $growth_rate = null;
+	protected $mode = null;
 
 	public function __construct() 
 	{

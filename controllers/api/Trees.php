@@ -8,6 +8,7 @@ use Lib\Upload;
 class Trees extends Controller 
 {
 	protected $trees = null;
+	protected $files = null;
 
 	public function __construct() 
 	{

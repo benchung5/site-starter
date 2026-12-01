@@ -7,6 +7,8 @@ use Lib\Utils;
 
 class Plants extends Controller 
 {
+	protected $trees;
+
 	public function __construct() 
 	{
 		$this->trees = $this->load_model('trees_model');
